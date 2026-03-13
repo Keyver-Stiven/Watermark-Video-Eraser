@@ -1,9 +1,3 @@
-# Watermark Video Eraser
-
-Detecta y elimina marcas de agua **estáticas** de videos usando análisis de frames + inpainting.
-
----
-
 ## Instalación rápida
 
 ```bash
